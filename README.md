@@ -2,7 +2,7 @@
 - 👀 I’m interested in Software Engineering.
 - 🌱 I’m currently learning more about Software Engineering.
 - 💞️ I’m looking to collaborate on SW Engineering and Web development projects
-- 📫 How to reach me ... you can't...
+- 📫 How to reach me: https://github.com/m4tice/my-specifications
 
 <!---
 m4tice/m4tice is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
